@@ -43,3 +43,8 @@ mkdir bge_course
 ```
 cd bge_course
 ```
+
+Κατεβάζουμε τα αρχεία του μαθήματος
+```
+wget https://drive.google.com/drive/folders/1TlHJUTmy0lgkbI50mWPlnzesjPXr7nHH?usp=sharing
+```
