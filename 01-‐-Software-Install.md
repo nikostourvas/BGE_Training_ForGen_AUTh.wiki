@@ -57,3 +57,9 @@ mamba env create --name bge_course --file environment.yaml
 ```
 
 # Βήμα 3 - Εγκατάσταση R & R-Studio
+Κατεβάζουμε τη γλώσσα προγραμματισμού R επιλέγοντας το κατάλληλο αρχείο για το λειτουργικό μας σύστημα από το σύνδεσμο:
+```
+https://cran.rstudio.com/
+``` 
+
+![image](https://github.com/user-attachments/assets/e6f84fda-8186-42d7-8b88-3445d62b391a)
