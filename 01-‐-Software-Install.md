@@ -55,3 +55,5 @@ conda activate base
 ```
 mamba env create --name bge_course --file environment.yaml
 ```
+
+# Βήμα 3 - Εγκατάσταση R & R-Studio
