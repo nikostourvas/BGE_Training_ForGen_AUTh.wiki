@@ -1,3 +1,0 @@
-```
-chmod +x plinkFilterForPCAdapt.sh
-```
