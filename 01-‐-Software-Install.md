@@ -27,3 +27,10 @@ curl -L https://github.com/conda-forge/miniforge/releases/latest/download/Minifo
 bash Miniforge3-Linux-x86_64.sh
 ```
 
+Όταν ερωτηθείτε το παρακάτω
+```
+Do you wish the installer to prepend the install location to PATH ...? [yes|no]
+```
+
+Γράψτε `yes` και πατήστε enter
+
