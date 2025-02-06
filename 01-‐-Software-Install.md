@@ -63,3 +63,11 @@ https://cran.rstudio.com/
 ``` 
 
 ![image](https://github.com/user-attachments/assets/e6f84fda-8186-42d7-8b88-3445d62b391a)
+Έπειτα εγκαθιστούμε το R-Studio, κατεβάζοντας το κατάλληλο αρχείο από τον παρακάτω σύνδεσμο και εκτελώντας το.
+```
+https://posit.co/download/rstudio-desktop/
+```
+
+Τέλος εγκαθιστούμε τα εξής στατιστικά πακέτα από το **τερματικό του R-Studio** με την εξής εντολή:
+```R
+install.packages(c("tidyverse", "pcadapt", "ggpubr"))
