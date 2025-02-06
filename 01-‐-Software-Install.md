@@ -19,11 +19,11 @@ wsl --install
 Συμπληρώνουμε τον κωδικό 
 
 # Βήμα 1 - Εγκατάσταση Snakemake
-```
+```bash
 curl -L https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh -o Miniforge3-Linux-x86_64.sh
 ```
 
-```
+```bash
 bash Miniforge3-Linux-x86_64.sh
 ```
 
@@ -35,24 +35,24 @@ bash Miniforge3-Linux-x86_64.sh
 
 # Βήμα 2 - Εγκατάσταση λογισμικού
 Θα δημιουργήσουμε ένα νέο φάκελο δίνοντας την εντολή:
-```
+```bash
 mkdir bge_course
 ```
 
 και στη συνέχεια εκτελούμε τις εντολές
-```
+```bash
 cd bge_course
 ```
 
-```
+```bash
 curl -O https://raw.githubusercontent.com/nikostourvas/BGE_Training_ForGen_AUTh/refs/heads/main/environment.yaml
 ```
 
-```
+```bash
 conda activate base
 ```
 
-```
+```bash
 mamba env create --name bge_course --file environment.yaml
 ```
 
