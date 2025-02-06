@@ -86,4 +86,4 @@ mamba env create --name bge_course --file environment.yaml
 
 Τέλος εγκαθιστούμε τα εξής στατιστικά πακέτα από το **τερματικό του R-Studio** με την εξής εντολή:
 ```R
-install.packages(c("tidyverse", "pcadapt", "ggpubr"))
+install.packages(c("tidyverse", "pcadapt"))
