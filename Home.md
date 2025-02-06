@@ -1,3 +1,3 @@
-Welcome to the BGE_Training_ForGen_AUTh wiki!
+## Welcome to the BGE_Training_ForGen_AUTh wiki!
 
-Use the sidebar on your right to navigate the tutorials
+## Use the sidebar on your right to navigate the tutorials
