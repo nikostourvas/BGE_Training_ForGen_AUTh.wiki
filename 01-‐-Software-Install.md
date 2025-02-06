@@ -6,6 +6,9 @@
 cmd
 ```
 
+![image](https://github.com/user-attachments/assets/b78848f3-29fb-4519-aa06-30f2858df31e)
+
+
 Στο τερματικό που θα ανοίξει δίνουμε την εντολή
 ```
 wsl --install
