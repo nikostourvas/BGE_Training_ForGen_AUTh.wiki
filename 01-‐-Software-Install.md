@@ -31,6 +31,7 @@ wsl --install
 ***
 
 # Βήμα 1 - Εγκατάσταση περιβάλλοντος conda
+Ανοίγουμε ένα τερματικό Ubuntu (αν χρησιμοποιούμε Windows) ή το τερματικό του λειτουργικού μας συστήματος σε Apple macos ή linux και δίνουμε τις παρακάτω εντολές. _Θυμηθείτε ότι μπορείτε να αντιγράψετε και να επικολλήσετε τις εντολές στο τερματικό με δεξί κλίκ._ 
 ```bash
 curl -L https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh -o Miniforge3-Linux-x86_64.sh
 ```
