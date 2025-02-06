@@ -39,12 +39,19 @@ bash Miniforge3-Linux-x86_64.sh
 mkdir bge_course
 ```
 
-και στη συνέχεια εκτελούμε την εντολή
+και στη συνέχεια εκτελούμε τις εντολές
 ```
 cd bge_course
 ```
 
-Κατεβάζουμε τα αρχεία του μαθήματος
 ```
-wget https://drive.google.com/drive/folders/1TlHJUTmy0lgkbI50mWPlnzesjPXr7nHH?usp=sharing
+curl -O https://raw.githubusercontent.com/nikostourvas/BGE_Training_ForGen_AUTh/refs/heads/main/environment.yaml
+```
+
+```
+conda activate base
+```
+
+```
+mamba env create --name bge_course --file environment.yaml
 ```
