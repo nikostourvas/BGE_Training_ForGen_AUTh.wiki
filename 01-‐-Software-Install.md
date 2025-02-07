@@ -72,7 +72,7 @@ conda activate base
 mamba env create --name bge_course --file environment.yaml
 ```
 
-# Βήμα 3 - Εγκατάσταση R & R-Studio
+# Βήμα 3 - Εγκατάσταση R & RStudio
 Κατεβάζουμε τη γλώσσα προγραμματισμού R επιλέγοντας το κατάλληλο αρχείο για το λειτουργικό μας σύστημα από το σύνδεσμο:
 
 [https://cran.rstudio.com/](https://cran.rstudio.com/)
