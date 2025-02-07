@@ -1,4 +1,10 @@
 # Βήμα 0 - (μόνο για Windows 10-11)
+
+Δείτε το βίντεο εγκατάστασης.
+
+[![Watch the video](https://github.com/user-attachments/assets/1bf47bdf-2ebc-4e63-9e9d-daedc9635638)](https://youtu.be/LkKXGw5-ntA?si=5mJipHJm936QEO9p)
+
+
 Έαν διαθέτετε υπολογιστή με Apple macos ή linux προχωρήστε στο Βήμα 1.
 
 Γράφουμε στη μπάρα αναζήτησης
@@ -74,7 +80,10 @@ mamba env create --name bge_course --file environment.yaml
 
 # Βήμα 3 - Εγκατάσταση R & RStudio
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SRv1Wz4j9HQ?si=6fIaL_ZKM0NujwvY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Δείτε το βίντεο εγκατάστασης.
+
+[![Watch the video](https://github.com/user-attachments/assets/d790dad1-b91d-4563-986c-e8840a29302b)](https://youtu.be/SRv1Wz4j9HQ?si=2-Zvhv49JAf076U9)
+
 
 Κατεβάζουμε τη γλώσσα προγραμματισμού R επιλέγοντας το κατάλληλο αρχείο για το λειτουργικό μας σύστημα από το σύνδεσμο:
 
