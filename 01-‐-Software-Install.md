@@ -1,4 +1,10 @@
 # Βήμα 0 - (μόνο για Windows 10-11)
+
+Δείτε το βίντεο εγκατάστασης.
+
+[![Watch the video](https://github.com/user-attachments/assets/1bf47bdf-2ebc-4e63-9e9d-daedc9635638)](https://youtu.be/LkKXGw5-ntA?si=5mJipHJm936QEO9p)
+
+
 Έαν διαθέτετε υπολογιστή με Apple macos ή linux προχωρήστε στο Βήμα 1.
 
 Γράφουμε στη μπάρα αναζήτησης
@@ -22,7 +28,7 @@ wsl --install
 ![image](https://github.com/user-attachments/assets/8be5f719-17d8-4463-b2ac-c68aba0c40d5)
 
 
-Στο τερματικό που θα εμφανιστεί, δηλώνουμε ένα username και κωδικό. Στα windows 11 το username είναι προσυμπληρωμένο αλλά μπορούμε να το αλλάξουμε. Αφου γράψουμε το username μας πατάμε enter.
+Στο τερματικό που θα εμφανιστεί, δηλώνουμε ένα username και κωδικό. Το username είναι προσυμπληρωμένο αλλά μπορούμε να το αλλάξουμε. Αφου γράψουμε το username μας πατάμε enter.
 
 Έπειτα συμπληρώνουμε τον κωδικό μας και πατάμε enter. Θα μας ζητηθεί να συμπληρώσουμε τον κωδικό μας δύο φορές για επιβεβαίωση.
 
@@ -72,7 +78,13 @@ conda activate base
 mamba env create --name bge_course --file environment.yaml
 ```
 
-# Βήμα 3 - Εγκατάσταση R & R-Studio
+# Βήμα 3 - Εγκατάσταση R & RStudio
+
+Δείτε το βίντεο εγκατάστασης.
+
+[![Watch the video](https://github.com/user-attachments/assets/d790dad1-b91d-4563-986c-e8840a29302b)](https://youtu.be/SRv1Wz4j9HQ?si=2-Zvhv49JAf076U9)
+
+
 Κατεβάζουμε τη γλώσσα προγραμματισμού R επιλέγοντας το κατάλληλο αρχείο για το λειτουργικό μας σύστημα από το σύνδεσμο:
 
 [https://cran.rstudio.com/](https://cran.rstudio.com/)
